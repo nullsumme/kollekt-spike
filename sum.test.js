@@ -3,3 +3,4 @@ import assert from 'node:assert/strict'
 import { sum } from './sum.js'
 
 test('adds numbers', () => assert.equal(sum([1, 2, 3]), 6))
+test('returns zero for an empty list', () => assert.equal(sum([]), 0))
